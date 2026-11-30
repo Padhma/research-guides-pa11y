@@ -458,7 +458,8 @@
       
       const hasUnderline = computedStyle.textDecoration.includes('underline') || 
                           computedStyle.textDecorationLine === 'underline' ||
-                          computedStyle.borderBottom !== 'none';
+                          (computedStyle.borderBottomStyle !== 'none' &&
+                           parseFloat(computedStyle.borderBottomWidth) > 0);
       
       const linkColor = computedStyle.color;
       const parentColor = parentStyle ? parentStyle.color : null;
