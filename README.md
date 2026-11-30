@@ -36,12 +36,14 @@ Research Guides Pa11y solves this by:
 |---|---|
 | Images | Missing alt attributes, generic/filename alt text, alt text quality |
 | Headings | Empty headings, skipped heading levels, image-only headings |
-| Links | URL-only link text, generic phrases ("click here"), links opening in new windows without warning, visually indistinguishable links |
+| Links | URL-only link text, generic phrases ("click here"), links opening in new windows without warning (reported as a warning), visually indistinguishable links |
 | Color Contrast | Text failing WCAG 2.1 AA contrast ratios (4.5:1 normal, 3:1 large) |
 | Tables | Missing headers, invalid scope attributes, layout tables, missing semantic structure |
 | Forms | Input fields without labels, buttons without labels |
 | Embedded Content | Iframes missing titles, duplicate iframe names |
 | Structure | Duplicate IDs (common from copy-pasting), empty containers, icon-only elements without labels |
+
+The new-window notice is a usability advisory, not a WCAG 2.1 A/AA violation. It is related to [Success Criterion 3.2.5, Change on Request (Level AAA)](https://www.w3.org/WAI/WCAG21/Understanding/change-on-request.html) and the advisory [technique G201](https://www.w3.org/WAI/WCAG21/Techniques/general/G201). Research Guides Pa11y reports it as a **Warning**; the tool checks WCAG A/AA and does not claim AAA conformance.
 
 ---
 
